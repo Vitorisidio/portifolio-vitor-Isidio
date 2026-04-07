@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'TT Norms Pro', sans-serif;
+    scroll-behavior: smooth;
+    text-decoration: none;
+}
+
+body{
+    background-image: linear-gradient(to right top, #80c7f3, #8fd9e1, #bce5d3, #e6eeda, #fef9f2);
+}
+
+/*********************** HEADER *****************/
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header ul{
+    display: flex;
+    background-color: rgba(64, 99, 134, 0.70);
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+
+header ul li{
+    list-style: none;
+}
+
+header ul li a{
+    margin: 0 15px;
+    color: #1e3551;
+}
+
+header ul li a:hover{
+    color: rgb(196, 233, 221);
+}
+
+/*********************** GERAL *****************/
+section{
+    padding: 100px;
+}
+
+/*********************** HOME *****************/
+.home{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home img{
+    width: 200px;
+}
+
+.home h1{
+    text-transform: uppercase;
+    color: #243148;
+    font-size: 5em;
+    text-align: center;
+}
+
+.home span{
+    font-weight: 600;
+}
+
+.home h3{
+    color: #243148;
+    font-size: 2em;
+    text-align: center;
+}
+
+.btn{
+    background-color: #375C80;
+    color: #bce5d3;
+    border-radius: 40px;
+    padding: 10px 80px;
+    margin-top: 10px;
+}
+
+/*********************** SOBRE *****************/
+
+.heading h4{ 
+    color: #243148;
+    font-size: 25px;
+    text-align: center;
+}
+
+.heading h2{
+    text-transform: uppercase;
+    color: #243148;
+    font-size: 45px;
+    text-align: center;
+}
+
+.heading{
+    margin-bottom: 30px;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contentBx p{
+    color: #243148;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.sobre-mim img{
+    width: 80%;
+}
+
+.sobre-mim .vitor {
+    width: 350px;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+    margin: 0 auto; /* centraliza */
+}
+
+/*********************** SKILLS *****************/
+.tecnologias{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tecnologias .content{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.card img{
+    width: 130px;
+}
+
+.card{
+    background: rgba(54,91,127,0.3);
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.card:hover{
+    background: rgba(33, 102, 80, 0.3);
+    transition: 0.4s;
+}
+
+hr{
+    margin-top: 40px;
+    width: 60%;
+    height: 2px;
+    background-image: linear-gradient(to right, transparent, #243148, transparent);  
+}
+
+/*********************** PROJETOS *****************/
+.projetos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.projetos .content{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.projetos .casos{
+    width: 30%;
+    padding: 15px;
+}
+
+.projetos img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.projetos img:hover{
+    transform: scale(1.01);
+    transition: 0.5s;
+}
+
+/*********************** CONTATO *****************/
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.redes-sociais ul{
+    display: flex;
+    margin-top: 50px;
+}
+
+.redes-sociais ul li{
+    list-style: none;
+}
+
+.redes-sociais ul li a{
+    margin: 0 20px;
+    color: #243148;
+}
+
+.redes-sociais ul li a:hover{
+    transform: scale(1.2);
+    transition: 0.2s;
+}
+
+.contato p{
+    color: #243148;
+    font-size: 20px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+/********* FOOTER **************/
+footer{
+    background-color: rgba(64, 99, 134, 0.70);
+    text-align: center;
+    padding: 20px;
+}
